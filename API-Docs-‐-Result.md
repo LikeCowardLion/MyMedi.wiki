@@ -128,3 +128,19 @@
     - `age`: Integer
     - `date`: String
     - `score`: Integer
+
+### 6. Save Result
+**\- 결과 저장**
+
+- **EndPoint:** `/result`
+- **Method:** `POST`
+- **Request:**
+    - `userId`: UUID
+    - `gameId`: UUID
+    - `score`: Integer
+    - `startedAt`: String
+    - `finishedAt`: String
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `resultId`: UUID
