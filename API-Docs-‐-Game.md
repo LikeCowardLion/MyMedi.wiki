@@ -11,8 +11,21 @@
 - **Response:**
   - `success`: Boolean
   - `message`: String
-  - `gameInfo`: Game (gameId, title, category) 
+  - `gameList`: Game (gameId, title, category) 
     - `gameId`: UUID (unique)
     - `title`: String
     - `category`: String
 
+### 2. Get Recommended Game
+**\- 추천 게임 조회**
+
+- **EndPoint:** `/game/recommend/user/{userId}`
+- **Method:** `GET`
+- **Request:** None
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `gameInfo`: Game (gameId, title, category) 
+    - `gameId`: UUID (unique)
+    - `title`: String
+    - `category`: String
