@@ -19,11 +19,99 @@
 ### 2. Get Result Count
 **\- 결과 횟수 조회**
 
-- **EndPoint:** `/result/count`
+- **EndPoint:** `/result/count/user/{userId}`
 - **Method:** `GET`
-- **Request:**
-    - `userId`: UUID
+- **Request:** None
 - **Response:**
   - `success`: Boolean
   - `message`: String
-  - `gameInfo`: Integer //...
+  - `resultCount`: Integer
+
+### 3. Get Month Result
+**\- 월간 결과 조회**
+
+- **EndPoint:** `/result/month`
+- **Method:** `POST`
+- **Request:**
+    - `userId`: UUID
+    - `gameId`: UUID
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `dayResultList`: dayResult (date, dayResultCount, category, title, startedAt, finishedAt)
+    - `date`: Integer
+    - `dayResultCount`: Integer
+    - `detailResultList`: detailResult (category, title, startedAt, finishedAt)
+      - `category`: String
+      - `title`: String
+      - `startedAt`: String
+      - `finishedAt`: String
+- **Response Success Example:**
+```json
+{
+    "success": true,
+    "message": "월간 결과 조회 성공",
+    "dayResultList": [
+        {
+            "date": 1,
+            "dayResultCount": 5,,
+            "detailResultList": [
+                {
+                    "category": "소근육",
+                    "title": "자동차 핸들링",
+                    "startedAt": "09:00",
+                    "finishedAt": "09:20"
+                },
+                {
+                    "category": "소근육",
+                    "title": "자동차 핸들링",
+                    "startedAt": "09:30",
+                    "finishedAt": "09:41"
+                },
+                "..."
+            ]
+
+        },
+       "..."
+    ]
+}
+```
+
+### 4. Get Week Result
+**\- 주간 결과 조회**
+
+- **EndPoint:** `/result/week`
+- **Method:** `POST`
+- **Request:**
+    - `userId`: UUID
+    - `gameId`: UUID
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `resultList`: Result (date, bestScore)
+    - `date`: String
+    - `bestScore`: Integer
+- **Response Success Example:**
+```json
+{
+    "success": true,
+    "message": "주간 결과 조회 성공",
+    "resultList": [
+        {
+            "date": "3/2",
+            "bestScore": 70
+        },
+        {
+            "date": "3/3",
+            "bestScore": 73
+        },
+       "..."
+    ]
+}
+```
+
+### 5. Get Detail Result
+**\- 상세 결과 조회**
+
+### 6. Get All Rank
+**\- 랭킹 조회**
