@@ -34,7 +34,7 @@
 
 **\- 유저 생성**
 
-- **Endpoint:** `/user/join`
+- **Endpoint:** `/user/register`
 - **Method:** `POST`
 - **Request:**
     - `emailId` : String
