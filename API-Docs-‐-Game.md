@@ -113,5 +113,32 @@
 ### 5. Get Detail Result
 **\- 상세 결과 조회**
 
+- **EndPoint:** `/result/detail`
+- **Method:** `POST`
+- **Request:**
+    - `userId`: UUID
+    - `gameId`: UUID
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `userBestScore`: Integer
+  - `userAvgScore`: Integer
+  - `ageGroupAvgScore`: Integer
+
 ### 6. Get All Rank
 **\- 랭킹 조회**
+
+- **EndPoint:** `/rank`
+- **Method:** `POST`
+- **Request:**
+    - `userId`: UUID
+    - `gameId`: UUID
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `userResultInfo`: Result(rank, nickname, age, date, score)
+    - `rank`: Integer
+    - `nickname`: String
+    - `age`: Integer
+    - `date`: String
+    - `score`: Integer
