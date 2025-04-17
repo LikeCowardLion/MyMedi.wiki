@@ -5,7 +5,7 @@
 ### 1. Get Result Count
 **\- 결과 횟수 조회**
 
-- **EndPoint:** `/result/user/{userId}/count`
+- **EndPoint:** `/user/{userId}/result/count`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
@@ -16,7 +16,7 @@
 ### 2. Get Month Result
 **\- 월간 결과 조회**
 
-- **EndPoint:** `/result/user/{userId}/game/{gameId}/month`
+- **EndPoint:** `/user/{userId}/result/month`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
@@ -64,7 +64,7 @@
 ### 3. Get Week Result
 **\- 주간 결과 조회**
 
-- **EndPoint:** `/result/user/{userId}/game/{gameId}/week`
+- **EndPoint:** `/user/{userId}/result/week/{gameId}`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
@@ -95,7 +95,7 @@
 ### 4. Get Detail Result
 **\- 상세 결과 조회**
 
-- **EndPoint:** `/result/user/{userId}/game/{gameId}/detail`
+- **EndPoint:** `/user/{userId}/result/detail/{gameId}`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
@@ -108,7 +108,7 @@
 ### 5. Get All Rank
 **\- 랭킹 조회**
 
-- **EndPoint:** `/rank/user/{userId}/game/{gameId}`
+- **EndPoint:** `/user/{userId}/result/rank/{gameId}`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
@@ -124,7 +124,7 @@
 ### 6. Save Result
 **\- 결과 저장**
 
-- **EndPoint:** `/result`
+- **EndPoint:** `/user/{userId}/result`
 - **Method:** `POST`
 - **Request:**
     - `userId`: UUID
