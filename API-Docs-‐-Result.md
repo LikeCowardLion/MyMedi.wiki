@@ -5,7 +5,7 @@
 ### 1. Get Result Count
 **\- 결과 횟수 조회**
 
-- **EndPoint:** `/result/count/user/{userId}`
+- **EndPoint:** `/result/user/{userId}/count`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
@@ -16,11 +16,9 @@
 ### 2. Get Month Result
 **\- 월간 결과 조회**
 
-- **EndPoint:** `/result/month`
-- **Method:** `POST`
-- **Request:**
-    - `userId`: UUID
-    - `gameId`: UUID
+- **EndPoint:** `/result/user/{userId}/game/{gameId}/month`
+- **Method:** `GET`
+- **Request:** None
 - **Response:**
   - `success`: Boolean
   - `message`: String
@@ -66,11 +64,9 @@
 ### 3. Get Week Result
 **\- 주간 결과 조회**
 
-- **EndPoint:** `/result/week`
-- **Method:** `POST`
-- **Request:**
-    - `userId`: UUID
-    - `gameId`: UUID
+- **EndPoint:** `/result/user/{userId}/game/{gameId}/week`
+- **Method:** `GET`
+- **Request:** None
 - **Response:**
   - `success`: Boolean
   - `message`: String
@@ -99,11 +95,9 @@
 ### 4. Get Detail Result
 **\- 상세 결과 조회**
 
-- **EndPoint:** `/result/detail`
-- **Method:** `POST`
-- **Request:**
-    - `userId`: UUID
-    - `gameId`: UUID
+- **EndPoint:** `/result/user/{userId}/game/{gameId}/detail`
+- **Method:** `GET`
+- **Request:** None
 - **Response:**
   - `success`: Boolean
   - `message`: String
@@ -114,11 +108,9 @@
 ### 5. Get All Rank
 **\- 랭킹 조회**
 
-- **EndPoint:** `/rank`
-- **Method:** `POST`
-- **Request:**
-    - `userId`: UUID
-    - `gameId`: UUID
+- **EndPoint:** `/rank/user/{userId}/game/{gameId}`
+- **Method:** `GET`
+- **Request:** None
 - **Response:**
   - `success`: Boolean
   - `message`: String
