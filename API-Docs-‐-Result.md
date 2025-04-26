@@ -82,6 +82,8 @@
 {
     "success": false,
     "message": "월간 결과 조회 실패",
+    "dayResultList": null
+}
 ```
 
 ### 3. Get Week Result
@@ -173,10 +175,15 @@
 ```
 {
     "resultId": "fb3273ce-e8e5-4dbf-8ec2-fa557bb10e97",
-    "success": false,
-    "message": "결과 저장 실패"
+    "success":  true,
+    "message": "결과 저장 성공"
 }
 ```
 - **Response Failure Example**
 ```
+{
+    "resultId": null,
+    "success": false,
+    "message": "결과 저장 실패"
+}
 ```
