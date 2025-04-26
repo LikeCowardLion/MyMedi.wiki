@@ -12,6 +12,22 @@
   - `success`: Boolean
   - `message`: String
   - `resultCount`: Integer
+- **Response Success Example**
+```
+{
+    "success": true,
+    "count": 5,
+    "message": "결과 횟수 조회 성공"
+}
+```
+- **Response Failure Example**
+```
+{
+    "success": false,
+    "count": null,
+    "message": "결과 횟수 조회 실패"
+}
+```
 
 ### 2. Get Month Result
 **\- 월간 결과 조회**
@@ -41,17 +57,17 @@
             "dayResultCount": 5,,
             "detailResultList": [
                 {
-                    "category": "소근육",
-                    "title": "자동차 핸들링",
-                    "startedAt": "09:00",
-                    "finishedAt": "09:20"
+                    "title": "Hangliding",
+                    "category": "FLEXIBILITY",
+                    "startedAt": "13:10",
+                    "finishedAt": "13:11"
                 },
                 {
-                    "category": "소근육",
-                    "title": "자동차 핸들링",
-                    "startedAt": "09:30",
-                    "finishedAt": "09:41"
-                },
+                    "title": "Hangliding",
+                    "category": "FLEXIBILITY",
+                    "startedAt": "14:33",
+                    "finishedAt": "14:34"
+                }
                 "..."
             ]
 
@@ -59,6 +75,13 @@
        "..."
     ]
 }
+```
+
+- **Response Failure Example:**
+```json
+{
+    "success": false,
+    "message": "월간 결과 조회 실패",
 ```
 
 ### 3. Get Week Result
@@ -132,7 +155,28 @@
     - `score`: Integer
     - `startedAt`: String
     - `finishedAt`: String
+- **Request Example**
+```
+{
+    "gameId" : "8c1f02b9-4d90-4aa8-981d-2f02f7a9e2f3",
+    "userId" : "a6c92e61-2d4e-4d5f-8b11-77e6c4a9be89",
+    "score" : 70,
+    "startedAt" : "2025-04-28 13:10:33",
+    "finishedAt" : "2025-04-28 13:11:48"
+}
+```
 - **Response:**
   - `success`: Boolean
   - `message`: String
   - `resultId`: UUID
+- **Response Success Example**
+```
+{
+    "resultId": "fb3273ce-e8e5-4dbf-8ec2-fa557bb10e97",
+    "success": false,
+    "message": "결과 저장 실패"
+}
+```
+- **Response Failure Example**
+```
+```
