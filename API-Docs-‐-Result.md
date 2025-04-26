@@ -92,8 +92,8 @@
 }
 ```
 
-### 4. Get Detail Result
-**\- 상세 결과 조회**
+### 4. Get Result Statistic
+**\- 결과 통계 조회**
 
 - **EndPoint:** `/user/{userId}/result/detail/{gameId}`
 - **Method:** `GET`
