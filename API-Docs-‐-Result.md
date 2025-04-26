@@ -16,7 +16,7 @@
 ### 2. Get Month Result
 **\- 월간 결과 조회**
 
-- **EndPoint:** `/user/{userId}/result/month`
+- **EndPoint:** `/user/{userId}/result/month/{year}/{month}`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
