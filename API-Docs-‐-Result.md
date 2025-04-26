@@ -92,7 +92,7 @@
 }
 ```
 
-### 4. Get Result Statistic
+### 4. Get Statistic Result
 **\- 결과 통계 조회**
 
 - **EndPoint:** `/user/{userId}/result/detail/{gameId}`
