@@ -37,7 +37,30 @@
 - **Request:** 
   `title` : String
   `category` : String
+- **Request Example**
+```json
+{
+    "title" : "풋 컬링",
+    "category" : "GROSS_MOTOR"
+}
+```
 - **Response:**
   - `success`: Boolean
   - `message`: String
   - `gameId` : UUID
+- **Response Success Example**
+```json
+{
+    "gameId": "f43cb81c-5124-4270-a9da-cc8e086676df",
+    "success": true,
+    "message": "게임 저장 성공"
+}
+```
+- **Response Failure Example**
+```json
+{
+    "gameId": null,
+    "success": false,
+    "message": "게임 저장 실패"
+}
+```
