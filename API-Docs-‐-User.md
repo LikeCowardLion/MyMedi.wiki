@@ -80,7 +80,7 @@
     "tall" : 163,
     "weight" : 63
 }
-```json
+```
 - **Response:**
     - `success` : Boolean
     - `message` : String
