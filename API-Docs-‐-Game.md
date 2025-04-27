@@ -36,7 +36,7 @@
 - **Method:** `POST`
 - **Request:** 
   `title` : String
-  `category` : String
+  `category` : String // `GROSS_MOTOR`, `FINE_MOTOR`, `FLEXIBILITY`
 - **Request Example**
 ```json
 {
