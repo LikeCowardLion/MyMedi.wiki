@@ -31,7 +31,7 @@
     - `category`: String
 
 ### 3. Save Game
-**\- 게임 생성**
+**\- 게임 저장**
 - **EndPoint:** `/game`
 - **Method:** `POST`
 - **Request:** 
