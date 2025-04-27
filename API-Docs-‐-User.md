@@ -155,6 +155,12 @@
 - **Method:** `DELETE`
 - **Request:**
     - `userId` : UUID
+- **Request Example**
+```json
+{
+    "userId" : "c4bc08c5-8742-4c82-9ed7-5c7022856229"
+}
+```
 - **Response:**
     - `success` : Boolean
     - `message` : String
@@ -164,7 +170,7 @@
 ```json
 {
     "success": true,
-    "message": "user delete success"
+    "message": "유저 삭제 성공"
 }
 ```
 
@@ -173,6 +179,6 @@
 ```json
 {
     "success": false,
-    "message": "user delete failure"
+    "message": "유저 삭제 실패"
 }
 ```
