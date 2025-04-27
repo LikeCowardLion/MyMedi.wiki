@@ -40,14 +40,42 @@
     - `emailId` : String
     - `password` : String
     - `nickname` : String
-    - `sex` : Int
+    - `gender` : Int
     - `age` : Int
     - `tall` : Int
     - `weight` : Int
+- **Request Example`
+```
+{
+    "emailId" : "user4@naver.com",
+    "password" : "user4",
+    "nickname" : "유저4",
+    "gender" : "FEMALE",
+    "age" : 40,
+    "tall" : 163,
+    "weight" : 63
+}
+```
 - **Response:**
     - `success` : Boolean
     - `message` : String
     - `userId` : UUID
+- **Response Success Example`
+```
+{
+    "success": true,
+    "message": "유저 생성 성공",
+    "userId": "6c48a8c5-f581-4e1f-99c8-4bd7191e500d"
+}
+```
+- **Response Failure Example`
+```
+{
+    "success": false,
+    "message": "유저 생성 실패",
+    "userId": null
+}
+```
 
 ### 3. Update User
 
@@ -57,18 +85,42 @@
 - **Method:** `PUT`
 - **Request:**
     - `userId` : UUID
-    - `emailId` : String
-    - `password` : String
-    - `image` : String
     - `nickname` : String
-    - `sex` : Int
+    - `gender` : Int
     - `age` : Int
     - `tall` : Int
     - `weight` : Int
+```
+- **Request Example`
+{
+    "userId" : "626fadb9-606e-4cb3-8a7e-da55cdcd42a4",
+    "nickname" : "야옹2",
+    "gender" : "FEMALE",
+    "age" : 23,
+    "tall" : 155,
+    "weight" : 45
+}
+```
 - **Response:**
     - `success` : Boolean
     - `message` : String
     - `userId` : UUID
+- **Response Success Example`
+```
+{
+    "success": true,
+    "message": "유저 수정 성공",
+    "userId": "626fadb9-606e-4cb3-8a7e-da55cdcd42a4"
+}
+```
+- **Response Failure Example`
+```
+{
+    "success": false,
+    "message": "유저 수정 실패",
+    "userId": null
+}
+```
 
 ### 4. Delete User
 
