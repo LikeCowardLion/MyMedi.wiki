@@ -10,23 +10,48 @@
 - **Request:**
     - `emailId` : String
     - `password` : String
+- **ReqeustExample**
+```json
+{
+    "emailId" : "user4@naver.com",
+    "password" : "user4"
+}
+```
 - **Response:**
     - `success` : Boolean
     - `message` : String
-- Response Success Example
+    - `userInfo` : User(userId, image, nickname, gender, age, tall, weight)
+      - `userId` : String
+      - `image` : String
+      - `nickname` : String
+      - `gender` : String
+      - `age` : Int
+      - `tall` : Int
+      - `weight` : Int
+- **Response Success Example**
 
 ```json
 {
+    "userInfo": {
+        "userId": "6c48a8c5-f581-4e1f-99c8-4bd7191e500d",
+        "image": "",
+        "nickname": "유저4",
+        "gender": "FEMALE",
+        "age": 40,
+        "tall": 163,
+        "weight": 63
+    },
     "success": true,
-    "message": "user login success"
+    "message": "유저 로그인 성공"
 }
 ```
-- Response Failure Example
+- **Response Failure Example**
 
 ```json
 {
+    "userInfo": null,
     "success": false,
-    "message": "user login failure"
+    "message": "유저 로그인 실패"
 }
 ```
 
@@ -40,12 +65,12 @@
     - `emailId` : String
     - `password` : String
     - `nickname` : String
-    - `gender` : Int
+    - `gender` : String
     - `age` : Int
     - `tall` : Int
     - `weight` : Int
-- **Request Example`
-```
+- **Request Example**
+```json
 {
     "emailId" : "user4@naver.com",
     "password" : "user4",
@@ -55,13 +80,13 @@
     "tall" : 163,
     "weight" : 63
 }
-```
+```json
 - **Response:**
     - `success` : Boolean
     - `message` : String
     - `userId` : UUID
 - **Response Success Example`
-```
+```json
 {
     "success": true,
     "message": "유저 생성 성공",
@@ -69,7 +94,7 @@
 }
 ```
 - **Response Failure Example`
-```
+```json
 {
     "success": false,
     "message": "유저 생성 실패",
@@ -91,7 +116,8 @@
     - `tall` : Int
     - `weight` : Int
 ```
-- **Request Example`
+- **Request Example**
+```json
 {
     "userId" : "626fadb9-606e-4cb3-8a7e-da55cdcd42a4",
     "nickname" : "야옹2",
@@ -106,7 +132,7 @@
     - `message` : String
     - `userId` : UUID
 - **Response Success Example`
-```
+```json
 {
     "success": true,
     "message": "유저 수정 성공",
@@ -114,7 +140,7 @@
 }
 ```
 - **Response Failure Example`
-```
+```json
 {
     "success": false,
     "message": "유저 수정 실패",
