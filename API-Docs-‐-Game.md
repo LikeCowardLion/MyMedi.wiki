@@ -29,3 +29,15 @@
     - `gameId`: UUID (unique)
     - `title`: String
     - `category`: String
+
+### 3. Save Game
+**\- 게임 생성**
+- **EndPoint:** `/game`
+- **Method:** `POST`
+- **Request:** 
+  `title` : String
+  `category` : String
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `gameId` : UUID
