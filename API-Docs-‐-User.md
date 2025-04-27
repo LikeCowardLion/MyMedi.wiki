@@ -115,7 +115,6 @@
     - `age` : Int
     - `tall` : Int
     - `weight` : Int
-```
 - **Request Example**
 ```json
 {
