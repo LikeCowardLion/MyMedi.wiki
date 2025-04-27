@@ -32,11 +32,13 @@
 
 ### 3. Save Game
 **\- 게임 저장**
+
+**category Enum 타입 : `GROSS_MOTOR`, `FINE_MOTOR`, `FLEXIBILITY`**
 - **EndPoint:** `/game`
 - **Method:** `POST`
 - **Request:** 
   `title` : String
-  `category` : String // `GROSS_MOTOR`, `FINE_MOTOR`, `FLEXIBILITY`
+  `category` : String
 - **Request Example**
 ```json
 {
