@@ -133,7 +133,7 @@
 ### 4. Get Statistic Result
 **\- 결과 통계 조회**
 
-- **EndPoint:** `/user/{userId}/result/detail/{gameId}`
+- **EndPoint:** `/user/{userId}/result/statistic/{gameId}`
 - **Method:** `GET`
 - **Request:** None
 - **Response:**
@@ -143,7 +143,20 @@
   - `userAvgScore`: Integer
   - `ageGroupAvgScore`: Integer
 
-### 5. Get All Rank
+### 5. Get All Statistic Result // 이거 없었는데 아무도 몰랐군 !
+**\- 결과 통계 전체 조회**
+
+- **EndPoint:** `/user/{userId}/result/statistic`
+- **Method:** `GET`
+- **Request:** None
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `statisticList`: Statistic(userAvgScore, ageGroupAvgScore)
+    - `userAvgScore`: Integer
+    - `ageGroupAvgScore`: Integer
+
+### 6. Get All Rank
 **\- 랭킹 조회**
 
 - **EndPoint:** `/user/{userId}/result/rank/{gameId}`
@@ -159,7 +172,7 @@
     - `date`: String
     - `score`: Integer
 
-### 6. Save Result
+### 7. Save Result
 **\- 결과 저장**
 
 - **EndPoint:** `/user/{userId}/result`
