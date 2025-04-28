@@ -139,9 +139,10 @@
 - **Response:**
   - `success`: Boolean
   - `message`: String
-  - `userBestScore`: Integer
-  - `userAvgScore`: Integer
-  - `ageGroupAvgScore`: Integer
+  - `statisticInfo`: Statistic(userAvgScore, ageGroupAvgScore)
+    - `userBestScore`: Integer
+    - `userAvgScore`: Integer
+    - `ageGroupAvgScore`: Integer
 
 ### 5. Get All Statistic Result // 이거 없었는데 아무도 몰랐군 !
 **\- 결과 통계 전체 조회**
