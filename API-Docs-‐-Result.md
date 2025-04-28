@@ -105,15 +105,28 @@
     "message": "주간 결과 조회 성공",
     "resultList": [
         {
-            "date": "3/2",
-            "bestScore": 70
+            "date": "04/29",
+            "bestScore": 120
         },
         {
-            "date": "3/3",
-            "bestScore": 73
+            "date": "04/28",
+            "bestScore": 110
+        },
+        {
+            "date": "04/27",
+            "bestScore": 80
         },
        "..."
     ]
+}
+```
+
+- **Response Failure Example:**
+```json
+{
+    "success": false,
+    "message": "주간 결과 조회 실패",
+    "resultList": null
 }
 ```
 
