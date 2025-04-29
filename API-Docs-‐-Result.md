@@ -160,7 +160,7 @@
 ```json
 {
     "success": true,
-    "message": "결과 통계 조회 성공",
+    "message": "결과 통계 조회 실패",
     "statisticInfo": null
 }
 ```
