@@ -226,7 +226,13 @@
   - `userResultInfo`: Result(rank, nickname, age, date, score)
     - `rank`: Integer
     - `nickname`: String
-    - `age`: Integer
+    - `age`: String
+    - `date`: String
+    - `score`: Integer
+  - `resultList`: Result(rank, nickname, age, date, score)
+    - `rank`: Integer
+    - `nickname`: String
+    - `age`: String
     - `date`: String
     - `score`: Integer
 
