@@ -214,7 +214,7 @@
 }
 ```
 
-### 6. Get All Rank
+### 6. Get Rank Result
 **\- 랭킹 조회**
 
 - **EndPoint:** `/user/{userId}/result/rank/{gameId}`
