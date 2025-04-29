@@ -223,18 +223,19 @@
 - **Response:**
   - `success`: Boolean
   - `message`: String
-  - `userResultInfo`: Result(rank, nickname, age, date, score)
-    - `rank`: Integer
-    - `nickname`: String
-    - `age`: String
-    - `date`: String
-    - `score`: Integer
-  - `resultList`: Result(rank, nickname, age, date, score)
-    - `rank`: Integer
-    - `nickname`: String
-    - `age`: String
-    - `date`: String
-    - `score`: Integer
+  - `rankInfo`: Rank(userResultInfo, resultList)
+    - `userResultInfo`: Result(rank, nickname, age, date, score)
+      - `rank`: Integer
+      - `nickname`: String
+      - `age`: String
+      - `date`: String
+      - `score`: Integer
+    - `resultList`: Result(rank, nickname, age, date, score)
+      - `rank`: Integer
+      - `nickname`: String
+      - `age`: String
+      - `date`: String
+      - `score`: Integer
 
 ### 7. Save Result
 **\- 결과 저장**
