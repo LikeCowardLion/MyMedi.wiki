@@ -236,6 +236,48 @@
       - `age`: String
       - `date`: String
       - `score`: Integer
+- **Response Success Example:**
+```json
+{
+    "success": true,
+    "rankInfo": {
+        "userResultInfo": {
+            "rank": 6,
+            "nickname": "유저4",
+            "age": "40대",
+            "date": "2025.04.27",
+            "score": 110
+        },
+        "resultList": [
+            {
+                "rank": 1,
+                "nickname": "hello",
+                "age": "40대",
+                "date": "2025.04.29",
+                "score": 120
+            },
+            {
+                "rank": 2,
+                "nickname": "hello",
+                "age": "40대",
+                "date": "2025.04.29",
+                "score": 110
+            },
+            "..."
+        ],
+    }
+    "message": "결과 랭킹 전체 조회 성공"
+}
+```
+
+- **Response Failure Example:**
+```json
+{
+    "success": true,
+    "message": "결과 랭킹 전체 조회 실패",
+    "rankInfo": null
+}
+```
 
 ### 7. Save Result
 **\- 결과 저장**
