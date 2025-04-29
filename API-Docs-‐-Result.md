@@ -215,7 +215,7 @@
 ```
 
 ### 6. Get Rank Result
-**\- 결과 랭킹 조회**
+**\- 결과 랭킹 전체 조회**
 
 - **EndPoint:** `/user/{userId}/result/rank/{gameId}`
 - **Method:** `GET`
