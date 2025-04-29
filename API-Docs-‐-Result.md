@@ -199,7 +199,7 @@
             "userAvgScore": 0.0,
             "ageGroupAvgScore": 0.0
         },
-        ...
+        "..."
     ],
     "message": "결과 통계 전체 조회 성공"
 }
@@ -209,7 +209,7 @@
 ```json
 {
     "success": true,
-    "message": "결과 통계 전체 조회 성공",
+    "message": "결과 통계 전체 조회 실패",
     "statisticList": null
 }
 ```
