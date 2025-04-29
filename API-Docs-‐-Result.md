@@ -143,6 +143,27 @@
     - `userBestScore`: Integer
     - `userAvgScore`: Integer
     - `ageGroupAvgScore`: Integer
+- **Response Success Example:**
+```json
+{
+    "success": true,
+    "statisticInfo": {
+        "userBestScore": 120,
+        "userAvgScore": 68.0,
+        "ageGroupAvgScore": 73.0
+    },
+    "message": "결과 통계 조회 성공"
+}
+```
+
+- **Response Failure Example:**
+```json
+{
+    "success": true,
+    "message": "결과 통계 조회 성공",
+    "statisticInfo": null
+}
+```
 
 ### 5. Get All Statistic Result // 이거 없었는데 아무도 몰랐군 !
 **\- 결과 통계 전체 조회**
