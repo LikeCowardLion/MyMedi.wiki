@@ -174,9 +174,45 @@
 - **Response:**
   - `success`: Boolean
   - `message`: String
-  - `statisticList`: Statistic(userAvgScore, ageGroupAvgScore)
+  - `statisticList`: Statistic(gameId, userAvgScore, ageGroupAvgScore)
+    - `gameId`: UUID
     - `userAvgScore`: Integer
     - `ageGroupAvgScore`: Integer
+
+- **Response Success Example:**
+```json
+{
+    "success": true,
+    "statisticList": [
+        {
+            "gameId": "8c1f02b9-4d90-4aa8-981d-2f02f7a9e2f3",
+            "userAvgScore": 68.0,
+            "ageGroupAvgScore": 73.0
+        },
+        {
+            "gameId": "68bd94d0-d999-4fe9-86f0-34a09fbd3879",
+            "userAvgScore": 0.0,
+            "ageGroupAvgScore": 0.0
+        },
+        {
+            "gameId": "a699ac38-9f5e-4e0e-9022-76e9ec0d961e",
+            "userAvgScore": 0.0,
+            "ageGroupAvgScore": 0.0
+        },
+        ...
+    ],
+    "message": "결과 통계 전체 조회 성공"
+}
+```
+
+- **Response Failure Example:**
+```json
+{
+    "success": true,
+    "message": "결과 통계 전체 조회 성공",
+    "statisticList": null
+}
+```
 
 ### 6. Get All Rank
 **\- 랭킹 조회**
