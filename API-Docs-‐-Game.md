@@ -15,6 +15,29 @@
     - `gameId`: UUID (unique)
     - `title`: String
     - `category`: String
+- **Response Success Example**
+```json
+{
+    "success": true,
+    "gameList": [
+        {
+            "gameId": "8c1f02b9-4d90-4aa8-981d-2f02f7a9e2f3",
+            "title": "행글라이딩",
+            "category": "FLEXIBILITY"
+        },
+        "..."
+    ],
+    "message": "게임 전체 조회 성공"
+}
+```
+- **Response Failure Example**
+```json
+{
+    "gameList": null,
+    "success": false,
+    "message": "게임 전체 조회 실패"
+}
+```
 
 ### 2. Get Recommended Game
 **\- 추천 게임 조회**
